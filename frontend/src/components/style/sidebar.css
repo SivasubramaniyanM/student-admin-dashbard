@@ -1,0 +1,65 @@
+.menu {
+    display: flex;
+    gap: 2.3rem;
+    height: 10vh;
+    align-items: center;
+    padding: 0;
+    justify-content: space-around;
+    background-color: #d6cbd3; /* Light lavender background for a soft, clean look */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+}
+
+.logo {
+    text-align: center;
+    padding: 20px;
+    color: #ada397; /* Neutral earthy tone for logo text */
+    align-items: center;
+    display: flex;
+    gap: 20px;
+    background: linear-gradient(90deg, #eca1a6, #bdcebe); /* Gradient with complementary pastel colors */
+    border-radius: 10px;
+    color: white; /* White text for contrast */
+}
+
+.logo, .icon {
+    font-size: 1.5rem;
+}
+
+.menu--list {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+
+.menu--list .item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    font-size: 1.2rem;
+    text-decoration: none;
+    outline: none;
+    font-weight: 600;
+    padding: 10px;
+    border-radius: 10px;
+    transition: 0.3s ease-in-out;
+    color: #ada397; /* Neutral earthy tone for text */
+    background-color: #bdcebe; /* Subtle greenish-gray background for items */
+    font-family: "Spectral", sans-serif;
+    font-weight: 700;
+}
+
+.menu--list .item:hover {
+    background:green; /* Gradient hover effect with warm pastel colors */
+    color: white; /* White text for better visibility on hover */
+    transform: scale(1.05); /* Slight zoom effect on hover */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Shadow for better hover feedback */
+}
+
+.menu--list .item.active {
+    background: green; /* Earthy neutral background for active items */
+    color: white;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3); /* Highlight active state */
+}
+.item{
+    border: none;
+}

@@ -1,0 +1,162 @@
+/* Container Styling */
+.courses-container {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  width: 100%;
+}
+
+/* Tabs Styling */
+.courses-tabs {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.tab {
+  padding: 10px 20px;
+  background-color: #fff;
+  border-radius: 20px;
+  border: 1px solid #ddd;
+  cursor: pointer;
+  font-size: 14px;
+  color: #333;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.tab.active {
+  background-color: #007bff;
+  color: #fff;
+  border-color: #007bff;
+}
+
+.tab:hover {
+  background-color: #0056b3;
+  color: #fff;
+  border-color: #0056b3;
+}
+
+/* Courses List */
+.courses-list {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: space-between; /* Ensure proper spacing between rows */
+  margin-top: 20px;
+}
+
+.course-card {
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  width: calc(25% - 20px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  overflow: hidden; /* Ensure content stays within bounds */
+  transition: all 0.3s ease; /* Smooth animation for hover effects */
+  margin-bottom: 20px; /* Adds space between rows */
+}
+
+/* Hover Effects for Course Cards */
+.course-card:hover {
+  background-color: #007bff;
+  color: white;
+  transform: scale(1.05); /* Slight zoom-in */
+  box-shadow: 0 6px 10px rgba(0, 0, 0, 0.15); /* Enhance focus shadow */
+}
+
+.course-card:hover .course-title,
+.course-card:hover .creator,
+.course-card:hover .rating {
+  color: white; /* Change text color for better contrast */
+}
+
+.course-card:hover .continue-btn {
+  background-color: white; /* Invert button background */
+  color: #007bff; /* Match the hover color */
+}
+
+/* Image Container Styling */
+.image-container {
+  background-color: #abc5ed; /* Light blue background */
+  border-radius: 8px;
+  overflow: hidden;
+  text-align: center;
+  margin-bottom: 8px;
+  height: 200px; /* Set a fixed height */
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Ensure the image fills the container */
+.course-image {
+  width: 100%; /* Ensure the image width fills the container */
+  height: 100%; /* Ensure the image height fills the container */
+  object-fit: cover; /* Fill the container without distorting the aspect ratio */
+}
+
+/* Course Category */
+.course-category {
+  background-color: #e0f7fa;
+  color: #007bff;
+  padding: 5px 10px;
+  border-radius: 15px;
+  font-size: 12px;
+  margin-bottom: 10px;
+}
+
+/* Course Title */
+.course-title {
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+/* Progress Bar */
+.progress-bar {
+  width: 100%;
+  background-color: #f0f0f0;
+  height: 6px;
+  border-radius: 3px;
+  overflow: hidden;
+  margin-bottom: 10px;
+}
+
+.progress {
+  height: 6px;
+  background-color: #007bff;
+}
+
+/* Creator and Rating */
+.creator {
+  font-size: 12px;
+  margin-bottom: 5px;
+  color: #555;
+}
+
+.rating {
+  font-size: 12px;
+  color: #777;
+  margin-bottom: 10px;
+}
+
+/* Continue Button */
+.continue-btn {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  padding: 10px 20px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.3s;
+}
+
+.continue-btn:hover {
+  background-color: #0056b3;
+}
